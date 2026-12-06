@@ -6,7 +6,7 @@
 
 ## 2. Ссылка на прототип
 
-[https://erconali.github.io/gift-service/](https://erconali.github.io/gift-service/])
+[[https://erconali.github.io/gift-service/](https://erconali.github.io/gift-service/)]
 
 Скриншоты экранов находятся в папке `practical-work-06/assets/`.
 
